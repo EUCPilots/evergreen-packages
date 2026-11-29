@@ -1,10 +1,10 @@
 {
   "Application": {
-    "Name": "RemoteDisplayAnalyzer",
+    "Name": "RDAnalyzer",
     "Filter": "Get-EvergreenApp -Name \"RDAnalyzer\" | Select-Object -First 1",
     "Title": "Remote Display Analyzer",
     "Language": "en-US",
-    "Architecture": "x64"
+    "Architecture": "x86"
   },
   "PackageInformation": {
     "SetupType": "EXE",

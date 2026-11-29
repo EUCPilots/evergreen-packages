@@ -1,6 +1,6 @@
 ﻿{
     "Application": {
-        "Name": "Microsoft.NETLTS",
+        "Name": "Microsoft.NET",
         "Filter": "Get-EvergreenApp -Name \"Microsoft.NET\" | Where-Object { $_.Installer -eq \"windowsdesktop\" -and $_.Architecture -eq \"arm64\" -and $_.Channel -eq \"LTS\" } | Select-Object -First 1",
         "Title": "Microsoft Windows Desktop Runtime LTS",
         "Language": "en-US",
