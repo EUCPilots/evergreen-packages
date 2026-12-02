@@ -22,6 +22,6 @@
         "import": true,
         "type": "Evergreen",
         "app": "JGraphDrawIO",
-        "filter": "$_.Architecture -eq \"x86\" -and $_.Type -eq \"msi\""
+        "filter": "$_.Architecture -eq \"x64\" -and $_.Type -eq \"msi\""
     }
 }
