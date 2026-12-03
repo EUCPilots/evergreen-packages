@@ -8,8 +8,8 @@
   },
   "PackageInformation": {
     "SetupType": "MSI",
-    "SetupFile": "AcroRdrDCx64Upd2600322110_MUI.msp",
-    "Version": "26.003.22110",
+    "SetupFile": "AcroRdrDCx64Upd2600322182_MUI.msp",
+    "Version": "26.003.22182",
     "SourceFolder": "Source",
     "OutputFolder": "Package",
     "IconFile": "https://github.com/aaronparker/icons/raw/main/companyportal/Adobe-AcrobatReader.png"
@@ -54,7 +54,7 @@
       "Path": "C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat",
       "FileOrFolder": "Acrobat.exe",
       "Operator": "greaterThanOrEqual",
-      "VersionValue": "26.003.22110",
+      "VersionValue": "26.003.22182",
       "Check32BitOn64System": "false"
     }
   ],

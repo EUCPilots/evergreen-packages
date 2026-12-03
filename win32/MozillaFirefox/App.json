@@ -8,8 +8,8 @@
   },
   "PackageInformation": {
     "SetupType": "MSI",
-    "SetupFile": "Firefox Setup 161.0.msi",
-    "Version": "161.0",
+    "SetupFile": "Firefox Setup 161.0.1.msi",
+    "Version": "161.0.1",
     "SourceFolder": "Source",
     "OutputFolder": "Package",
     "IconFile": "https://github.com/aaronparker/icons/raw/main/companyportal/Mozilla-Firefox.png"
@@ -43,7 +43,7 @@
       "Path": "C:\\Program Files\\Mozilla Firefox",
       "FileOrFolder": "firefox.exe",
       "Operator": "greaterThanOrEqual",
-      "VersionValue": "161.0",
+      "VersionValue": "161.0.1",
       "Check32BitOn64System": "false"
     }
   ],
