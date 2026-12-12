@@ -8,8 +8,8 @@
   },
   "PackageInformation": {
     "SetupType": "MSI",
-    "SetupFile": "MicrosoftEdgeEnterprisearm64.msi",
-    "Version": "158.0.4370.45",
+    "SetupFile": "MicrosoftEdgeEnterpriseARM64.msi",
+    "Version": "159.0.4402.55",
     "SourceFolder": "Source",
     "OutputFolder": "Package",
     "IconFile": "https://github.com/aaronparker/icons/raw/main/companyportal/Microsoft-Edge.png"
@@ -43,7 +43,7 @@
       "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application",
       "FileOrFolder": "msedge.exe",
       "Operator": "greaterThanOrEqual",
-      "VersionValue": "158.0.4370.45",
+      "VersionValue": "159.0.4402.55",
       "Check32BitOn64System": "false"
     }
   ],

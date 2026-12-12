@@ -8,8 +8,8 @@
   },
   "PackageInformation": {
     "SetupType": "MSI",
-    "SetupFile": "paint.net.5.2.winmsi.x64.zip",
-    "Version": "5.2",
+    "SetupFile": "paint.net.5.2.1.winmsi.x64.zip",
+    "Version": "5.2.1",
     "SourceFolder": "Source",
     "OutputFolder": "Package",
     "IconFile": "https://github.com/aaronparker/icons/raw/main/companyportal/Paint.Net.png"
@@ -43,7 +43,7 @@
       "Path": "C:\\Program Files\\paint.net",
       "FileOrFolder": "paintdotnet.exe",
       "Operator": "greaterThanOrEqual",
-      "VersionValue": "5.2",
+      "VersionValue": "5.2.1",
       "Check32BitOn64System": "false"
     }
   ],

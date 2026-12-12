@@ -1,8 +1,8 @@
 {
   "PackageInformation": {
     "SetupType": "EXE",
-    "SetupFile": "VSCodeSetup-arm64-1.149.0.exe",
-    "Version": "1.149.0"
+    "SetupFile": "VSCodeSetup-arm64-1.150.0.exe",
+    "Version": "1.150.0"
   },
   "LogPath": "C:\\ProgramData\\Microsoft\\IntuneManagementExtension\\Logs",
   "InstallTasks": {

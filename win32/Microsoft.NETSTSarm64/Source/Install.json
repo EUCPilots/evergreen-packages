@@ -1,8 +1,8 @@
 {
   "PackageInformation": {
     "SetupType": "EXE",
-    "SetupFile": "windowsdesktop-runtime-11.0.0-win-arm64.exe",
-    "Version": "11.0.0"
+    "SetupFile": "windowsdesktop-runtime-11.0.1-win-arm64.exe",
+    "Version": "11.0.1"
   },
   "LogPath": "C:\\ProgramData\\Microsoft\\IntuneManagementExtension\\Logs",
   "InstallTasks": {
